@@ -34,6 +34,8 @@ Saya adalah seorang mahasiswa Informatika yang memiliki minat besar di bidang **
     Kumpulan karya dan proyek saya secara lengkap yang mencakup hasil eksplorasi *web development* maupun desain UI/UX.
 *   🌍 **[Jajal.in](#)** 
     Platform web kolaboratif yang dikembangkan oleh tim beranggotakan 4 orang. Platform ini berfokus untuk mengeksplorasi dan mempromosikan "hidden gem" atau wisata lokal yang belum banyak diketahui publik. 
+*   🌍 **[KiuAr](https://www.kiuar.my.id/)** 
+    KiuAr adalah aplikasi web generator QR Code dinamis gratis permanen yang memungkinkan Anda mengubah tautan tujuan kapan saja dan memantau jumlah scan tanpa perlu mencetak ulang gambar QR.
 
 ---
 
