@@ -41,7 +41,7 @@ Saya adalah seorang mahasiswa Informatika yang memiliki minat besar di bidang **
 
 ### 📊 Statistik GitHub
 
-![Statistik GitHub Faris](https://github-readme-stats.vercel.app/api?username=m-farisabdillah&show_icons=true&theme=tokyonight&locale=id)
+![Statistik GitHub Faris](./stats.svg)
 
 ---
 
